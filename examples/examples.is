@@ -1,0 +1,47 @@
+fib = function(n)
+    if n == 0 then
+        return 0
+    end if
+
+    a = 0
+    b = 1
+
+    for i in range(n - 1)
+        c = a + b
+        a = b
+        b = c
+    end for
+
+    return b
+end function
+
+print(fib(10))
+
+fizzBuzz = function(n)
+    for i in range(1, n)
+        s = "Fizz" * (i % 3 == 0) + "Buzz" * (i % 5 == 0)
+        if s == "" then
+            print(i)
+        else
+            print(s)
+        end if
+    end for
+end function
+
+fizzBuzz(100)
+
+max = function(arr)
+    if len(arr) == 0 then
+        return nil
+    end if
+
+    m = arr[0]
+
+    for i in arr
+        if i > m then m = i end if
+    end for
+
+    return m
+end function
+
+print(max([10, -1, 0, 2, 2025, 239]))

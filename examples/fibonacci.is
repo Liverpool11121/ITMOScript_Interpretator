@@ -1,0 +1,27 @@
+myBubbleSort = function(arr)
+    n = len(arr)
+    for i in range(n-1, 0, -1)
+        for j in range(0, i)
+            if arr[j] > arr[j+1] then
+                c = arr[j]
+                arr[j] = arr[j + 1]
+                arr[j+1] = c
+            end if
+        end for
+        println(arr)
+    end for
+end function
+
+l = [1]
+i = 10
+while i > 0
+    push(l, rnd(1000))
+    i -= 1
+end while
+
+println(l)
+myBubbleSort(l)
+sort(l)
+println(l[:(2)])
+
+int = double

@@ -1,0 +1,13 @@
+a = 123
+println(a)
+a = "qwerty"
+println(a)
+println(a * 3)
+println(a * 4.5)
+println(a * (-1.8))
+
+function(l, r)
+    a = 12345678
+    s = to_string(a)
+    println(s[l:r])
+end function(5, 6)
