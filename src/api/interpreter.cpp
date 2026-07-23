@@ -1,12 +1,23 @@
-#include "interpreter.h"
+#include <algorithm>
+#include <exception>
+#include <iosfwd>
+#include <iostream>
+#include <ostream>
+
+#include "itmoscript/interpreter.h"
+
+#include "lexer/LexicalAnalyzer.h"
+#include "modules/LibParser.h"
+#include "parser/Parser.h"
+#include "runtime/Interpreter.h"
 
 bool interpret(std::istream& input, std::ostream& output) {
     try {
-        LibParser lp("");
-    	LexicalAnalyzer lexer(input, lp);
+        LibParser libParser("");
+    	LexicalAnalyzer lexer(input, libParser);
     	if (!lexer.getOk()) {
         	std::cerr << "Lexer said that you loose in this battle. But you can fix code and win this war!" << std::endl;
-        	return 1;
+        	return true;
     	}
     
     	Parser parser(lexer);

@@ -1,8 +1,8 @@
 #pragma once
 #include <memory>
 
-#include "AST.h"
-#include "LexicalAnalyzer.h"
+#include "ast/AST.h"
+#include "lexer/LexicalAnalyzer.h"
 
 class Parser {
 public:

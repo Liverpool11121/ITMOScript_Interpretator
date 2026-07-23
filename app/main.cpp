@@ -3,13 +3,7 @@
 #include <cstring>
 #include <memory>
 
-#include "interpreter.h"
-
-#include "AST.h"
-#include "Parser.h"
-#include "LibParser.h"
-#include "interpretator.h"
-#include "LexicalAnalyzer.h"
+#include "itmoscript/interpreter.h"
 
 bool endsWithIs(const std::string& str) {
     const std::string suf = ".is";

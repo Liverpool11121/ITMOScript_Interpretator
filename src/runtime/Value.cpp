@@ -1,6 +1,5 @@
 #include <cmath>
 #include <sstream>
-#include <stdexcept>
 #include <iomanip>
 
 #include "Value.h"

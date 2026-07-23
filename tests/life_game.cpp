@@ -1,7 +1,7 @@
 #include <string>
 #include <vector>
 
-#include <interpreter.h>
+#include <../include/itmoscript/interpreter.h>
 #include <gtest/gtest.h>
 
 const std::string kUnreachable = "239";

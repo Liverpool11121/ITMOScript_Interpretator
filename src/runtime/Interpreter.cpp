@@ -5,7 +5,7 @@
 #include <cctype>
 #include <stdexcept>
 
-#include "interpretator.h"
+#include "Interpreter.h"
 
 Interpreter::Interpreter(std::istream& in, std::ostream& out)
     : in_(in)

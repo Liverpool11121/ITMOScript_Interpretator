@@ -1,5 +1,7 @@
-#include "LibParser.h"
+#include <sstream>
+#include <iostream>
 
+#include "LibParser.h"
 std::vector<std::string> LibParser::split(const std::string& s, char delim) {
 	std::stringstream ss(s);
 	std::string item;
@@ -57,10 +59,10 @@ std::string LibParser::getPath(const std::string& name) {
 
 	if (*path.rbegin() != '\\')
 		path.push_back('\\');
-	
-	auto dirs = split(name, '.');
-	for (int i = 0; i < dirs.size(); i++) {
-		path += dirs[i] + "\\";
+
+	const auto dirs = split(name, '.');
+	for (const auto & dir : dirs) {
+		path += dir + "\\";
 	}
 
 	path += (*dirs.rbegin()) + ".is";

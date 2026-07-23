@@ -3,10 +3,8 @@
 #include <string>
 #include <set>
 #include <vector>
-#include <fstream>
-#include <iostream>
 
-#include "LibParser.h"
+#include "modules/LibParser.h"
 
 struct Token;
 
@@ -41,7 +39,7 @@ public:
 
 private:
 	int line_ = 1;
-	int curr_ = 0;
+	size_t curr_ = 0;
 	bool isOk_ = true;
 	std::vector<Token> tokens_;
 

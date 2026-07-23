@@ -6,7 +6,7 @@
 #include <stack>
 
 #include "Value.h"
-#include "AST.h"
+#include "ast/AST.h"
 
 class Interpreter : public ASTVisitor {
 private:

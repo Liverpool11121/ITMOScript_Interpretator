@@ -1,7 +1,10 @@
-﻿#include "AST.h"
+﻿#pragma once
 #include <iostream>
+#include <memory>
 #include <sstream>
 #include <set>
+
+#include "ast/AST.h"
 
 class ASTPrinter : public ASTVisitor {
 private:

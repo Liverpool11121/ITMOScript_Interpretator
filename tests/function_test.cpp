@@ -1,4 +1,4 @@
-#include <interpreter.h>
+#include <../include/itmoscript/interpreter.h>
 #include <gtest/gtest.h>
 
 TEST(FunctionTestSuite, SimpleFunctionTest) {

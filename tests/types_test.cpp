@@ -1,6 +1,6 @@
 #include <gtest/gtest.h>
 #include <sstream>
-#include "interpreter.h"
+#include "../include/itmoscript/interpreter.h"
 
 
 TEST(TypesTestSuite, IntTest) {

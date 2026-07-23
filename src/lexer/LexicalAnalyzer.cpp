@@ -1,3 +1,5 @@
+#include <iostream>
+
 #include "LexicalAnalyzer.h"
 
 std::set<std::string> LexicalAnalyzer::getServiceWords_() {
@@ -289,8 +291,7 @@ LexicalAnalyzer::LexicalAnalyzer(std::istream& path, LibParser& libParser) {
 	for (size_t i = 0; i < tokens_.size(); i++) {
 		if (tokens_[i].val == "using") {
 			std::string libName;
-			size_t startLine = tokens_[i].line;
-
+			int startLine = tokens_[i].line;
 			for (i++; i < tokens_.size() && tokens_[i].line == startLine && tokens_[i].val != ";"; i++) {
 				libName += tokens_[i].val;
 			}
