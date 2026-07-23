@@ -208,7 +208,7 @@ void Interpreter::visit(ListExpression& node) {
 }
 
 void Interpreter::visit(FunctionExpression& node) {
-    lastVal_ = Value(node.params, std::shared_ptr<Statement>(node.statPtr.release()), currEnv_);
+    lastVal_ = Value(node.params, node.statPtr, currEnv_);
 }
 
 void Interpreter::visit(AssignmentStatement& node) {
